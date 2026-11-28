@@ -6,17 +6,22 @@ use Illuminate\Support\Facades\Schema;
 
 return new class extends Migration
 {
-    public function up(): void
-    {
-        Schema::table('images', function (Blueprint $table) {
-            $table->text('labels')->nullable();
-        });
-    }
+  public function up(): void
+{
+    Schema::table('images', function (Blueprint $table) {
+        $table->text('labels')->nullable();
+        $table->string('adult')->nullable();
+        $table->string('spoof')->nullable();
+        $table->string('medical')->nullable();
+        $table->string('violence')->nullable();
+        $table->string('racy')->nullable();
+    });
+}
 
-    public function down(): void
-    {
-        Schema::table('images', function (Blueprint $table) {
-            $table->dropColumn(['labels']);
-        });
-    }
+public function down(): void
+{
+    Schema::table('images', function (Blueprint $table) {
+        $table->dropColumn(['labels', 'adult', 'spoof', 'racy', 'medical', 'violence']);
+    });
+}
 };
