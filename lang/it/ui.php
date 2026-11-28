@@ -8,17 +8,15 @@ return [
     'search' => 'Cerca',
     'revisorZone' => 'Zona revisore',
     'hello' => 'Ciao',
-    'createArticle' => 'Crea articolo',
-    
-    'logout' => 'Logout',
-    
+    'createArticle' => 'Pubblica un articolo',
+    'logout' => 'Esci',
     'helloUser' => 'Ciao, utente!',
     'login' => 'Accedi',
     'register' => 'Registrati',
-    'details' => 'Dettagli',
-    
-    
-     // Categorie
+    'details' => 'Dettaglio',
+    'noArticles' => 'Non sono ancora stati creati articoli',
+
+    // Categories
     'Elettronica' => 'Elettronica',
     'Abbigliamento' => 'Abbigliamento',
     'Salute e Bellezza' => 'Salute e Bellezza',
@@ -30,23 +28,15 @@ return [
     'Accessori' => 'Accessori',
     'Motori' => 'Motori',
 
-     // Footer
-    'seeOtherBooks' => 'Scopri altri libri',
-    'bestsellers' => 'Più venduti',
-    'allBooks' => 'Tutti i libri',
-    'ourAuthors' => 'I nostri autori',
-    'contract' => 'Esecuzione del contratto',
-    'supply' => 'Fornitura',
-    'returns' => 'Resi',
-    'regulations' => 'Regolamento',
-    'privacyPolicy' => 'Privacy Policy',
-    'house' => 'Casa editrice',
-    'sendUsABook' => 'Inviaci un libro',
-    'writeToUs' => 'Scrivici',
-    'helpPurchasing' => 'Aiuto per gli acquisti',
-    'checkOrderStatus' => 'Controlla lo stato dell’ordine',
-    'joinNewsletter' => 'Iscriviti alla newsletter',
-    'becomeRevisorTitle' => 'Diventa revisore',
-    'becomeRevisorDescription' => 'Aiutaci a mantenere la qualità degli annunci.',
-    'becomeRevisorButton' => 'Diventa revisore',
+    // Footer
+    'footerAboutUs' => 'Chi siamo',
+    'footerProducts' => 'Prodotti',
+    'footerAwards' => 'Premi',
+    'footerHelp' => 'Aiuto',
+    'footerContact' => 'Contatti',
+    'footerDescription' => 'Presto.it è la piattaforma per trovare ottime occasioni, pubblicare i tuoi annunci in pochi passaggi e aiutare a revisionare i contenuti.',
+    'becomeRevisorTitle' => 'Vuoi diventare revisore?',
+    'becomeRevisorText' => 'Cliccando il pulsante qui sotto invierai una richiesta al nostro amministratore',
+    'becomeRevisorBtn' => 'Diventa revisore',
+    'footerCopyright' => 'Tutti i diritti riservati.',
 ];

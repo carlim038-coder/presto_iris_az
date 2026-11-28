@@ -2,100 +2,104 @@
     <div class="container-fluid pt-5">
         <div class="row">
             <div class="col-3">
-                <div class="rounded shadow bg-body-secondary p-3">
-                    <div class="display-5 text-center pb-2">
+                <div class="rounded shadow bg-body-secondary">
+                    <h1 class="display-5 text-center pb-2">
                         Revisor dashboard
-                    </div>
+                    </h1>
                 </div>
             </div>
+        </div>
 
-            <div class="col-9">
-                @if($article_to_check)
-                <div class="row justify-content-center pt-5">
+        @if (session()->has('message'))
+            <div class="row justify-content-center">
+                <div class="col-5 alert alert-success text-center shadow rounded">
+                    {{ session('message') }}
+                </div>
+            </div>
+        @endif
 
-                    {{-- Colonna delle immagini (sinistra) --}}
-                    <div class="col-md-8">
-                        <div class="row justify-content-center">
-                            @if ($article_to_check->images->count())
+        @if ($article_to_check)
+            <div class="row justify-content-center pt-5">
+                <div class="col-md-8">
+                    <div class="row justify-content-center">
+                        @if ($article_to_check->images->count())
                             @foreach ($article_to_check->images as $key => $image)
-                            {{-- INIZIO MODIFICA CARD --}}
-                            <div class="col-12">
-                                <div class="card mb-3">
-                                    <div class="row g-0 align-items-center">
-                                        <div class="col-md-3">
-                                            <img src="{{ $image->getUrl(300, 300) }}"
-                                                class="img-fluid rounded-start"
-                                                alt="Immagine {{ $key + 1 }} dell'articolo '{{ $article_to_check->title }}'">
-                                        </div>
-                                        <div class="col-md-4 ps-3">
-                                            <div class="card-body">
-                                                <h5>Labels</h5>
-                                                @if ($image->labels)
-                                                @foreach ($image->labels as $label)
-                                                #{{ $label }},
-                                                @endforeach
-                                                @else
-                                                <p class="fst-italic">No labels</p>
-                                                @endif
+                                <div class="col-12">
+                                    <div class="card mb-3">
+                                        <div class="row g-0 align-items-center">
+                                            <div class="col-md-3">
+                                                <img src="{{ $image->getUrl(300, 300) }}"
+                                                    class="img-fluid rounded-start"
+                                                    alt="Immagine {{ $key + 1 }} dell'articolo '{{ $article_to_check->title }}'">
                                             </div>
-                                        </div>
-                                        <div class="col-md-5">
-                                            <div class="card-body">
-                                                <h5>Ratings</h5>
-                                                <div class="row align-items-center">
-                                                    <div class="col-2">
-                                                        <div class="text-center mx-auto {{ $image->adult }}"></div>
-                                                    </div>
-                                                    <div class="col-10 text-nowrap">adult</div>
+                                            <div class="col-md-4 ps-3">
+                                                <div class="card-body">
+                                                    <h5>Labels</h5>
+                                                    @if ($image->labels)
+                                                        @foreach ($image->labels as $label)
+                                                            #{{ $label }},
+                                                        @endforeach
+                                                    @else
+                                                        <p class="fst-italic">No labels</p>
+                                                    @endif
                                                 </div>
-                                                <div class="row align-items-center">
-                                                    <div class="col-2">
-                                                        <div class="text-center mx-auto {{ $image->violence }}"></div>
+                                            </div>
+                                            <div class="col-md-5">
+                                                <div class="card-body">
+                                                    <h5>Ratings</h5>
+                                                    <div class="row align-items-center">
+                                                        <div class="col-2">
+                                                            <div class="text-center mx-auto {{ $image->adult }}"></div>
+                                                        </div>
+                                                        <div class="col-10 text-nowrap">adult</div>
                                                     </div>
-                                                    <div class="col-10 text-nowrap">violence</div>
-                                                </div>
-                                                <div class="row align-items-center">
-                                                    <div class="col-2">
-                                                        <div class="text-center mx-auto {{ $image->spoof }}"></div>
+                                                    <div class="row align-items-center">
+                                                        <div class="col-2">
+                                                            <div class="text-center mx-auto {{ $image->violence }}"></div>
+                                                        </div>
+                                                        <div class="col-10 text-nowrap">violence</div>
                                                     </div>
-                                                    <div class="col-10 text-nowrap">spoof</div>
-                                                </div>
-                                                <div class="row align-items-center">
-                                                    <div class="col-2">
-                                                        <div class="text-center mx-auto {{ $image->racy }}"></div>
+                                                    <div class="row align-items-center">
+                                                        <div class="col-2">
+                                                            <div class="text-center mx-auto {{ $image->spoof }}"></div>
+                                                        </div>
+                                                        <div class="col-10 text-nowrap">spoof</div>
                                                     </div>
-                                                    <div class="col-10 text-nowrap">racy</div>
-                                                </div>
-                                                <div class="row align-items-center">
-                                                    <div class="col-2">
-                                                        <div class="text-center mx-auto {{ $image->medical }}"></div>
+                                                    <div class="row align-items-center">
+                                                        <div class="col-2">
+                                                            <div class="text-center mx-auto {{ $image->racy }}"></div>
+                                                        </div>
+                                                        <div class="col-10 text-nowrap">racy</div>
                                                     </div>
-                                                    <div class="col-10 text-nowrap">medical</div>
+                                                    <div class="row align-items-center">
+                                                        <div class="col-2">
+                                                            <div class="text-center mx-auto {{ $image->medical }}"></div>
+                                                        </div>
+                                                        <div class="col-10 text-nowrap">medical</div>
+                                                    </div>
                                                 </div>
                                             </div>
                                         </div>
                                     </div>
                                 </div>
-                            </div>
-                            {{-- FINE MODIFICA CARD --}}
                             @endforeach
-                            @else
+                        @else
                             @for ($i = 0; $i < 6; $i++)
                                 <div class="col-6 col-md-4 mb-4 text-center">
-                                <img src="https://picsum.photos/300" alt="immagine segnaposto" class="img-fluid rounded shadow">
-                        </div>
-                        @endfor
+                                    <img src="https://picsum.photos/300" alt="immagine segnaposto"
+                                        class="img-fluid rounded shadow">
+                                </div>
+                            @endfor
                         @endif
                     </div>
                 </div>
 
-                {{-- Colonna dei dettagli e dei pulsanti (destra) --}}
                 <div class="col-md-4 ps-4 d-flex flex-column justify-content-between">
                     <div>
-                        <h1 class="h2">{{ $article_to_check->title }}</h1>
+                        <h1>{{ $article_to_check->title }}</h1>
                         <h3>Autore: {{ $article_to_check->user->name }}</h3>
                         <h4>{{ $article_to_check->price }} €</h4>
-                        <h4 class="fst-italic text-muted">{{ $article_to_check->category->name }}</h4>
+                        <h4 class="fst-italic text-muted">#{{ $article_to_check->category->name }}</h4>
                         <p class="h6">{{ $article_to_check->description }}</p>
                     </div>
                     <div class="d-flex pb-4 justify-content-around">
@@ -111,17 +115,19 @@
                         </form>
                     </div>
                 </div>
-
             </div>
-            @else
+        @else
             <div class="row justify-content-center align-items-center height-custom text-center">
                 <div class="col-12">
-                    <p class="fst-italic display-4">Nessun articolo da revisionare</p>
-                    <a href="{{ route('homepage') }}" class="mt-5 btn btn-success">Torna all'homepage</a>
+                    <h1 class="fst-italic display-4">
+                        Nessun articolo da revisionare
+                    </h1>
                 </div>
+                <a href="{{ route('homepage') }}" class="mt-5 btn btn-success">Torna all'homepage</a>
             </div>
-            @endif
-        </div>
-    </div>
+        @endif
     </div>
 </x-layout>
+```[cite: 3]
+
+Se hai bisogno di adattare qualche chiave di traduzione (come `ui.revisorZone`) o qualche classe custom del tuo CSS, dimmelo pure!
