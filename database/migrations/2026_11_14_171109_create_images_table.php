@@ -10,20 +10,22 @@ return new class extends Migration
      * Run the migrations.
      */
     public function up(): void
-{
-    Schema::create('images', function (Blueprint $table) {
-        $table->id();
-        $table->string('path')->nullable();
-        //chiave esterna
-        $table->unsignedBigInteger('article_id')->nullable();
-        $table->foreign('article_id')->references('id')->on('articles')->onDelete('cascade');
-        $table->timestamps();
-    });
-}
+    {
+        Schema::create('images', function (Blueprint $table) {
+            $table->id();
+            $table->string('path')->nullable();
+            // chiave esterna
+            $table->unsignedBigInteger('article_id')->nullable();
+            $table->foreign('article_id')->references('id')->on('articles')->onDelete('cascade');
+            $table->timestamps();
+        });
+    }
 
-public function down(): void
-{
-    Schema::dropIfExists('images');
-}
+    /**
+     * Reverse the migrations.
+     */
+    public function down(): void
+    {
+        Schema::dropIfExists('images');
+    }
 };
-

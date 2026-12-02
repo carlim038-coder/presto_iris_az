@@ -14,11 +14,11 @@
     <x-navbar />
     <div class="min-vh-100">
         @if (session()->has('message'))
-        <div class="row justify-content-center">
-            <div class="col-5 alert alert-success text-center shadow rounded">
-                {{ session('message') }}
+            <div class="row justify-content-center mt-3">
+                <div class="col-5 alert alert-success text-center shadow rounded mx-auto">
+                    {{ session('message') }}
+                </div>
             </div>
-        </div>
         @endif
 
         {{ $slot }}
@@ -26,4 +26,5 @@
     <x-footer />
     @livewireScripts
 </body>
+
 </html>

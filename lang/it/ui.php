@@ -34,7 +34,7 @@ return [
     'footerAwards' => 'Premi',
     'footerHelp' => 'Aiuto',
     'footerContact' => 'Contatti',
-    'footerDescription' => 'Presto.it è la piattaforma per trovare ottime occasioni, pubblicare i tuoi annunci in pochi passaggi e aiutare a revisionare i contenuti.',
+    'footerDescription' => 'Compra, vendi e trova l’occasione giusta in pochi clic. Il marketplace pensato per chi cerca qualità, risparmio e annunci sempre controllati.',
     'becomeRevisorTitle' => 'Vuoi diventare revisore?',
     'becomeRevisorText' => 'Cliccando il pulsante qui sotto invierai una richiesta al nostro amministratore',
     'becomeRevisorBtn' => 'Diventa revisore',

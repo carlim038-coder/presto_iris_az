@@ -10,14 +10,6 @@
             </div>
         </div>
 
-        @if (session()->has('message'))
-            <div class="row justify-content-center">
-                <div class="col-5 alert alert-success text-center shadow rounded">
-                    {{ session('message') }}
-                </div>
-            </div>
-        @endif
-
         @if ($article_to_check)
             <div class="row justify-content-center pt-5">
                 <div class="col-md-8">
@@ -35,9 +27,9 @@
                                             <div class="col-md-4 ps-3">
                                                 <div class="card-body">
                                                     <h5>Labels</h5>
-                                                    @if ($image->labels)
+                                                    @if (!empty($image->labels))
                                                         @foreach ($image->labels as $label)
-                                                            #{{ $label }},
+                                                            #{{ $label }}{{ !$loop->last ? ', ' : '' }}
                                                         @endforeach
                                                     @else
                                                         <p class="fst-italic">No labels</p>
@@ -106,12 +98,12 @@
                         <form action="{{ route('reject', ['article' => $article_to_check]) }}" method="POST">
                             @csrf
                             @method('PATCH')
-                            <button class="btn btn-danger py-2 px-5 fw-bold">Rifiuta</button>
+                            <button type="submit" class="btn btn-danger py-2 px-5 fw-bold">Rifiuta</button>
                         </form>
                         <form action="{{ route('accept', ['article' => $article_to_check]) }}" method="POST">
                             @csrf
                             @method('PATCH')
-                            <button class="btn btn-success py-2 px-5 fw-bold">Accetta</button>
+                            <button type="submit" class="btn btn-success py-2 px-5 fw-bold">Accetta</button>
                         </form>
                     </div>
                 </div>
@@ -128,6 +120,3 @@
         @endif
     </div>
 </x-layout>
-```[cite: 3]
-
-Se hai bisogno di adattare qualche chiave di traduzione (come `ui.revisorZone`) o qualche classe custom del tuo CSS, dimmelo pure!

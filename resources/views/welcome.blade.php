@@ -5,14 +5,8 @@
         </div>
     @endif
 
-    @if (session()->has('message'))
-        <div class="alert alert-success text-center shadow rounded w-50 mx-auto">
-            {{ session('message') }}
-        </div>
-    @endif
-
-    <div class="container-fluid">
-        <div class="row height-custom justify-content-center align-items-center text-center">
+    <div class="container-fluid text-center">
+        <div class="row height-custom justify-content-center align-items-center">
             <div class="col-12 pt-5">
                 <h1 class="display-1 fw-bold">Presto.it</h1>
                 @auth

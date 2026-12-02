@@ -34,7 +34,7 @@ return [
     'footerAwards' => 'Awards',
     'footerHelp' => 'Help',
     'footerContact' => 'Contact',
-    'footerDescription' => 'Presto.it is the platform to find great deals, publish your listings in a few steps, and help review contents.',
+    'footerDescription' => 'Buy, sell, and find the right deal in just a few clicks. The marketplace built for those looking for quality, savings, and verified listings.',
     'becomeRevisorTitle' => 'Do you want to become a revisor?',
     'becomeRevisorText' => 'By clicking the button below you will send a request to our admin',
     'becomeRevisorBtn' => 'Become a revisor',

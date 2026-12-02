@@ -84,11 +84,12 @@ body {
     height: 120px;
     width: 120px;
 }
-
 .card.card-w {
     background-color: var(--alabaster);
     color: var(--midnight-blue);
     border: 1px solid rgba(1, 48, 54, 0.14);
+    max-width: 280px;
+    width: 100%;
 }
 
 .card-img-custom {

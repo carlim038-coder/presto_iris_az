@@ -34,7 +34,7 @@ return [
     'footerAwards' => 'Premios',
     'footerHelp' => 'Ayuda',
     'footerContact' => 'Contacto',
-    'footerDescription' => 'Presto.it es la plataforma para encontrar grandes ofertas, publicar tus anuncios en pocos pasos y ayudar a revisar los contenidos.',
+    'footerDescription' => 'Compra, vende y encuentra la oportunidad perfecta en pocos clics. El marketplace pensado para quienes buscan calidad, ahorro y anuncios verificados.',
     'becomeRevisorTitle' => '¿Quieres convertirte en revisor?',
     'becomeRevisorText' => 'Al hacer clic en el botón de abajo enviarás una solicitud a nuestro administrador',
     'becomeRevisorBtn' => 'Convertirse en revisor',

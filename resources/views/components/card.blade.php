@@ -10,11 +10,10 @@
         </div>
 
         <div class="d-flex justify-content-evenly align-items-center mt-4">
-            <a href="{{ route('article.show', compact('article')) }}" class="btn btn-primary">
+            <a href="{{ route('article.show', compact('article')) }}" class="btn btn-primary btn-sm">
                 {{ __('ui.details') }}
             </a>
-
-            <a href="{{ route('byCategory', ['category' => $article->category]) }}" class="btn btn-outline-info text-capitalize">
+            <a href="{{ route('byCategory', ['category' => $article->category]) }}" class="btn btn-outline-info btn-sm text-capitalize text-nowrap">
                 {{ __("ui." . $article->category->name) }}
             </a>
         </div>
